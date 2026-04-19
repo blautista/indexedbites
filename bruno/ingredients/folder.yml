@@ -1,0 +1,7 @@
+info:
+  name: ingredients
+  type: folder
+  seq: 2
+
+request:
+  auth: inherit

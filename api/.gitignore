@@ -1,0 +1,6 @@
+.env
+.zed
+node_modules
+
+foundation_foods.json
+legacy_foods.json

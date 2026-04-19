@@ -1,0 +1,9 @@
+input {
+  padding: 20px;
+  font-size: 3rem;
+  width: 800px;
+}
+
+pre {
+  font-size: 2rem;
+}
